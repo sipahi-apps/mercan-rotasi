@@ -4,7 +4,7 @@
    sürdüren istek bitince kopyayı yeniler, yeni sürüm bir sonraki açılışta gelir.
    Yalnız aşağıdaki dosyalara karışır: oyun sunucusuna giden istekler ve sitenin öbür sayfaları buradan geçmez. */
 'use strict';
-const SURUM = '8fd2e8786b7b';
+const SURUM = '9e081c913adf';
 const DOSYALAR = ["./", "uygulama.webmanifest", "simge-192.png", "simge-512.png", "simge-512-maske.png"];          // ilki sayfanın kendisi ('./')
 const ON_EK = 'mercan-oyna-';           // bu adreste başka oyunların saklama alanı da olabilir: yalnız bu ön ek silinir
 const AD = ON_EK + SURUM;

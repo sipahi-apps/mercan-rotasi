@@ -35,7 +35,7 @@
 
 <header>
   <h1>Mercan Rotası - Gizlilik Politikası</h1>
-  <p class="alt">Yürürlük tarihi: 28 Aralık 2026</p>
+  <p class="alt">Yürürlük tarihi: 31 Aralık 2026</p>
 </header>
 
 <p>Bu sayfa, Android ve iPhone için hazırlanan ve tarayıcıda da oynanabilen <strong>Mercan Rotası</strong> oyununun
@@ -68,8 +68,9 @@ Oyunun hangi veriyi nereye gönderdiğini, neyi sakladığını ve verinizi nas�
   <li><strong>iPhone'da 1.1 ve sonrası:</strong> Çevrim içi özellikler vardır ve isteğe bağlıdır. Oyun ilk açılışta
   "Bu oyun çevrim içi" başlıklı bir kutuyla sorar. "Tamam" derseniz oyun sunucuya bağlanır. "Çevrim içi olmadan oyna"
   derseniz sunucuya hiçbir şey gönderilmez.</li>
-  <li><strong>Android uygulaması:</strong> Uygulamanın şu an çevrim içi sürümü yoktur. İleride çıkarsa orada da aynı
-  kurallar geçerli olur; farklı bir şey olursa bu sayfa o sürümden önce güncellenir.</li>
+  <li><strong>Android uygulaması:</strong> 1.2.1 ve önceki sürümlerde çevrim içi özellik yoktur; sunucuya hiçbir veri
+  gönderilmez. 1.2.2'den itibaren iPhone'daki 1.1 gibi isteğe bağlı çevrim içi özellikler vardır ve aynı kutuyla sorar;
+  "Tamam" derseniz sunucuya aynı bilgiler gider.</li>
   <li><strong>Tarayıcı sürümü (Android telefonda ve bilgisayarda):</strong> iPhone'daki 1.1 gibi isteğe bağlı çevrim içi
   özellikleri vardır ve aynı kutuyla sorar; "Tamam" derseniz sunucuya aynı bilgiler gider. Kaydın yeri ve sayfayı sunan
   GitHub için <a href="#tarayici">13. bölüme</a> bakın.</li>
@@ -125,6 +126,8 @@ sürümler için geçerlidir.</p>
 ganimeti hesaplamak, arkadaş listesini ve sıralamayı tutmak, günlük baskın sınırı gibi kurallarla kötüye kullanımı
 önlemek. Geliştirici bu kayıtlara bir arızayı gidermek ya da bir isteğinizi yerine getirmek için de bakabilir. Veriler
 reklam ya da pazarlama için kullanılmaz, sizi başka uygulamalarda ya da sitelerde izlemek için kullanılmaz, satılmaz.</p>
+<p>Bu veriler, kutuda "Tamam" diyerek çevrim içi oynamayı kabul ettiğiniz için işlenir. Verinizi silerek bundan
+istediğiniz an vazgeçebilirsiniz (<a href="#veri-silme">9. bölüm</a>).</p>
 
 <h2>4. Veriler nerede tutulur, kimle paylaşılır?</h2>
 <p>Oyunun sunucusu Cloudflare, Inc. şirketinin altyapısında çalışır. Veritabanı yurt dışındadır; Cloudflare'in Doğu
@@ -174,14 +177,15 @@ bir kopyası uygulamanın kendi klasöründe de tutulur. Oyun bu kopyayı hiçbi
 o da silinir.</p>
 
 <h2>7. İnternet ve izinler</h2>
-<p>Oyunun bütün içeriği uygulamanın içindedir ve oyun internet olmadan da oynanır. 1.0 sürümünde ve "Çevrim içi olmadan
-oyna" dediğinizde oyunun kendisi ağ isteği yapmaz. Uygulama sizden konum, kamera, mikrofon, rehber ya da dosya
+<p>Oyunun bütün içeriği uygulamanın içindedir ve oyun internet olmadan da oynanır. Çevrim içi özelliği olmayan
+sürümlerde ve "Çevrim içi olmadan oyna" dediğinizde oyunun kendisi ağ isteği yapmaz. Uygulama sizden konum, kamera, mikrofon, rehber ya da dosya
 erişimi gibi hiçbir izin istemez.</p>
 <ul>
   <li>Çevrim içi oynarken oyun yalnız kendi sunucusuna bağlanır. Bağlantı yoksa hiçbir şey gönderilmez; bekleyen
   baskınlar bağlantı gelince gider.</li>
-  <li>Android sürümü <code>INTERNET</code> iznini bildirir. Bu, oyunu çalıştıran uygulama altyapısının olağan
-  bildirimidir; Android uygulaması bu izinle veri göndermez.</li>
+  <li>Android sürümü <code>INTERNET</code> iznini bildirir. Oyun bu izni yalnız çevrim içi oynarken kendi
+  sunucusuna bağlanmak için kullanır; çevrim içi özelliği olmayan sürümlerde ve "Çevrim içi olmadan oyna" dediğinizde bu
+  izinle veri göndermez.</li>
   <li>Açılış ekranındaki Gizlilik penceresinde bu sayfaya giden "Tam Metin" düğmesi vardır. Sayfayı telefonunuzun
   tarayıcısı açar. Sayfa GitHub Pages üzerinde durur; ziyaretinizde GitHub'ın işlediği veriler için GitHub'ın gizlilik
   politikası geçerlidir.</li>
@@ -192,15 +196,19 @@ erişimi gibi hiçbir izin istemez.</p>
   üç boyutlu çizim için three.js'tir. Hepsi uygulamanın içinde çalışır; oyun bunların yapımcılarına veri göndermez.</li>
 </ul>
 
-<h2>8. Telefonunuzun yedeklemesi</h2>
+<h2 id="yedek">8. Telefonunuzun yedeklemesi</h2>
 <p>6. bölümdeki kayıtlar, telefonunuzun kendi yedekleme özelliğine uygulamanın öbür verileriyle birlikte girebilir:</p>
 <ul>
-  <li>Android'de Google yedeklemesi açıksa Android, uygulama verisini sizin kendi Google hesabınıza yedekleyebilir ve
-  yeni bir cihaza geri yükleyebilir.</li>
+  <li>Android'de Google yedeklemesi açıksa Android, uygulama verisini sizin kendi Google hesabınıza yedekleyebilir;
+  oyunu yeniden kurduğunuzda ya da yeni bir telefona geçtiğinizde geri yükleyebilir. Çevrim içi oynuyorsanız çevrim içi kimliğiniz de bu yedeğe girebilir; böylece yeni
+  telefonda aynı kaptan olarak sürdürebilirsiniz.</li>
   <li>iPhone'da iCloud yedeklemesi ya da bilgisayara yedekleme açıksa uygulama verisi sizin kendi iCloud hesabınıza
   ya da bilgisayarınıza yedeklenebilir ve yeni bir cihaza geri yüklenebilir. Çevrim içi kimliğiniz de bu yedeğe
   girebilir; böylece yeni telefonda aynı kaptan olarak sürdürebilirsiniz.</li>
 </ul>
+<p>Yedekle birlikte ilk açılış kutusuna verdiğiniz cevap da geri gelir. Cevabınız "Tamam" idiyse kutu yeniden çıkmaz ve
+oyun sunucuya aynı kimlikle bağlanır. Kaydınızı yedek alındıktan sonra silmiş olsanız da böyledir; o zaman bu kimlikle
+yeni bir kayıt açılır. Bunu istemezseniz oyunun içinden verinizi yeniden silin.</p>
 <p>Bu yedekleri telefonunuzun işletim sistemi yönetir; geliştiriciye ulaşmaz. Yedeklemeyi telefonunuzun Ayarlar
 bölümünden kapatabilir, eski yedekleri hesabınızın yedekleme ayarlarından silebilirsiniz. Bu yedekler için Google'ın
 ya da Apple'ın kendi gizlilik politikası geçerlidir.</p>
@@ -234,7 +242,8 @@ değildir.</p>
   <li>Verinizi e-postayla sildirdiyseniz ve oyun telefonunuzda çevrim içi kuruluysa, oyun bir sonraki bağlantıda yeniden
   kaydolur. Bunu istemiyorsanız oyunun içindeki düğmeyi kullanın. On iki ay sonra silinen kayıtta da böyledir:
   oyunu yeniden açarsanız yeni bir kayıt oluşur.</li>
-  <li>Sildikten sonra yeniden "Tamam" derseniz yeni bir kaptan olarak baştan kaydolursunuz; eski kayıt geri gelmez.</li>
+  <li>Sildikten sonra yeniden "Tamam" derseniz yeni bir kaptan olarak baştan kaydolursunuz; eski kayıt geri gelmez.
+  Telefon yedeğinden geri gelen eski kimlik için <a href="#yedek">8. bölüme</a> bakın.</li>
   <li>Kaydınız silinince sizin yaptığınız ve yediğiniz baskınların kayıtları da silinir. O baskınlarda başka
   oyuncuların kazandığı ya da kaybettiği altın değişmez.</li>
 </ul>
@@ -330,15 +339,15 @@ politikaları geçerlidir.</p>
 değiştirilir. Güncel politika her zaman bu sayfadadır.</p>
 
 <h2>16. İletişim</h2>
-<p>Geliştirici: Sipahi Apps (Google Play sayfasındaki geliştirici adıyla aynıdır; App Store'da satıcı olarak
-yayıncı hesabının sahibinin adı görünür). Gizlilikle ilgili sorularınız ve istekleriniz için:
+<p>Geliştirici: Sipahi Apps. Mağaza sayfalarında yayıncı hesabının adı görünür ve bu ad farklı olabilir; App
+Store'da hesap sahibinin adı yazar. Gizlilikle ilgili sorularınız ve istekleriniz için:
 <a href="mailto:sipahiapps@gmail.com">sipahiapps@gmail.com</a></p>
 
 <hr>
 
 <section lang="en" id="english">
 <h2>Privacy Policy - English summary</h2>
-<p class="alt">Effective date: 28 December 2026</p>
+<p class="alt">Effective date: 31 December 2026</p>
 <p>This is the privacy policy of <strong>Mercan Rotası</strong> for Android and iPhone and of its browser version.</p>
 <ul>
   <li><strong>In short.</strong> There are no accounts and no sign-in. The game never asks for your name, email address,
@@ -348,8 +357,8 @@ yayıncı hesabının sahibinin adı görünür). Gizlilikle ilgili sorularını
   nothing to the developer or to a game server. Version 1.1 and later on iPhone offer <em>optional</em> online
   features. On first launch a notice ("Bu oyun çevrim içi") asks you: "Tamam" (OK) connects the game to its server;
   "Çevrim içi olmadan oyna" (play without going online) means nothing is sent. Nothing is sent before you choose.
-  There is currently no online version of the Android app; if one is released, the same rules will apply, and this page
-  will be updated first if anything differs. The browser version (Android phones and computers) has the same optional
+  On Android, version 1.2.1 and earlier have no online features and send nothing to a game server; version 1.2.2 and
+  later have the same optional online features as version 1.1 on iPhone and ask in the same way. The browser version (Android phones and computers) has the same optional
   online features as version 1.1 on iPhone and asks in the same way.</li>
   <li><strong>Browser version.</strong> The game can be played without installing at
   <a href="https://sipahi-apps.github.io/mercan-rotasi/oyna/">sipahi-apps.github.io/mercan-rotasi/oyna</a>. On iPhone and
@@ -383,7 +392,8 @@ yayıncı hesabının sahibinin adı görünür). Gizlilikle ilgili sorularını
   raid learns that it was you, when, and how much gold was lost. Your random ID and key are shown to no one, and your
   friend code is shown in the game only to you.</li>
   <li><strong>Why.</strong> Only to run the online game (other captains' ships, raids, friends, ranking), to limit abuse,
-  to fix faults and to answer your requests. Not for advertising or marketing.</li>
+  to fix faults and to answer your requests. Not for advertising or marketing. The data is processed because you agreed to
+  play online by tapping "Tamam"; you can withdraw at any time by deleting your data.</li>
   <li><strong>Where, and who receives it.</strong> The game server runs on Cloudflare, Inc., which processes the data on
   the developer's behalf under its
   <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">data processing addendum</a>. The database is outside
@@ -407,14 +417,16 @@ yayıncı hesabının sahibinin adı görünür). Gizlilikle ilgili sorularını
   captain name number, player number, the number of the last raid applied, raids waiting to be sent and the choice you
   made on first launch. If you play without going online, the game sends this ID nowhere. On iPhone a copy of the same
   data is kept in the app's own folder in case iOS clears the app's web storage; it is deleted with the app.</li>
-  <li><strong>Internet and permissions.</strong> The game also works offline. Version 1.0, and later versions when you
-  choose not to go online, make no network requests of their own. The app asks for no permissions such as location,
-  camera, microphone, contacts or file access. The Android version declares the <code>INTERNET</code> permission as part
-  of its app framework. The "Tam Metin" button in the game's privacy box opens this page in your browser; the page is
+  <li><strong>Internet and permissions.</strong> The game also works offline. Versions without online features, and later
+  versions when you choose not to go online, make no network requests of their own. The app asks for no permissions such as location,
+  camera, microphone, contacts or file access. The Android version declares the <code>INTERNET</code> permission; the
+  game uses it only to reach its own server when you play online. The "Tam Metin" button in the game's privacy box opens this page in your browser; the page is
   hosted on GitHub Pages, under GitHub's privacy policy. The app contains open-source components, mainly Capacitor and
   three.js, that run inside the app; the game sends no data to their makers.</li>
   <li><strong>Device backup.</strong> Your phone's own backup (Google backup on Android; iCloud or computer backup on
-  iPhone) may include the data stored on your phone, including the online player ID. The developer never receives
+  iPhone) may include the data stored on your phone, including the online player ID and the choice you made on first
+  launch. If you had chosen to play online, a restored game connects again with the same ID without showing the box, even if
+  you deleted your record after the backup was made; in that case delete it in the game again. The developer never receives
   these backups. You can turn backup off in your device settings.</li>
   <li><strong>Retention.</strong> Your record on the server is kept until you delete it. If you do not connect online for
   twelve months, it is deleted automatically. Raid records older than twelve months are deleted too. This clean-up
@@ -457,7 +469,8 @@ yayıncı hesabının sahibinin adı görünür). Gizlilikle ilgili sorularını
   covered by their own policies. If the game's data practices change, this page is updated before that version is
   released.</li>
 </ul>
-<p>Developer: Sipahi Apps (on the App Store the seller shown is the publishing account's holder). Contact: <a href="mailto:sipahiapps@gmail.com">sipahiapps@gmail.com</a></p>
+<p>Developer: Sipahi Apps (the stores show the name of the publishing account, which may differ; on the App Store it
+is the account holder's name). Contact: <a href="mailto:sipahiapps@gmail.com">sipahiapps@gmail.com</a></p>
 </section>
 
 </main>
