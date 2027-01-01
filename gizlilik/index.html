@@ -19,6 +19,7 @@
   header{border-bottom:2px solid var(--vurgu);padding-bottom:14px;margin-bottom:8px}
   h1{font-size:1.6rem;line-height:1.25;margin:0 0 6px}
   h2{font-size:1.15rem;line-height:1.3;margin:30px 0 8px;color:var(--vurgu)}
+  h3{font-size:1rem;line-height:1.35;margin:18px 0 4px}
   p{margin:0 0 12px}
   ul{margin:0 0 12px;padding-left:22px}
   li{margin:0 0 6px}
@@ -35,7 +36,7 @@
 
 <header>
   <h1>Mercan Rotası - Gizlilik Politikası</h1>
-  <p class="alt">Yürürlük tarihi: 31 Aralık 2026</p>
+  <p class="alt">Yürürlük tarihi: 2 Ocak 2027</p>
 </header>
 
 <p>Bu sayfa, Android ve iPhone için hazırlanan ve tarayıcıda da oynanabilen <strong>Mercan Rotası</strong> oyununun
@@ -49,7 +50,8 @@ Oyunun hangi veriyi nereye gönderdiğini, neyi sakladığını ve verinizi nas�
     <li>Hesap açılmaz. Oyun adınızı, e-posta adresinizi, telefon numaranızı ve konumunuzu istemez. Google Play denemesine
     kendiniz katılırsanız Gmail adresinizi geliştirici görür (<a href="#tarayici">13. bölüm</a>).</li>
     <li>Reklam, kullanım ölçümü, hata raporu gönderimi ve üçüncü taraf izleyici yoktur. Verileriniz satılmaz.</li>
-    <li>Çevrim içi oynamak isteğe bağlıdır. Siz "Tamam" demeden oyunun sunucusuna hiçbir şey gönderilmez.</li>
+    <li>Çevrim içi oynamak isteğe bağlıdır. Siz onaylamadan oyunun sunucularına hiçbir şey gönderilmez. Onay, "Bu oyun
+    çevrim içi" kutusunda "Tamam" demek ya da "Arkadaşla Oyna"da "Oda Kur" veya "Katıl" düğmesine basmaktır.</li>
     <li>Çevrim içi oynarsanız sunucuya rastgele bir oyuncu kimliği ve oyun içi bilgileriniz gider. Bunları oyunun
     içinden istediğiniz an silebilirsiniz (<a href="#veri-silme">9. bölüm</a>).</li>
     <li>Sefer kaydınız ve Kaptanın Defteri telefonunuzda saklanır; tarayıcıda oynuyorsanız o cihazdaki o tarayıcıda.</li>
@@ -74,12 +76,18 @@ Oyunun hangi veriyi nereye gönderdiğini, neyi sakladığını ve verinizi nas�
   <li><strong>Tarayıcı sürümü (Android telefonda ve bilgisayarda):</strong> iPhone'daki 1.1 gibi isteğe bağlı çevrim içi
   özellikleri vardır ve aynı kutuyla sorar; "Tamam" derseniz sunucuya aynı bilgiler gider. Kaydın yeri ve sayfayı sunan
   GitHub için <a href="#tarayici">13. bölüme</a> bakın.</li>
+  <li><strong>Arkadaşınızla aynı denizde oynama:</strong> iPhone'da ve Android'de 1.3'ten itibaren, tarayıcı sürümünde
+  ise şimdiden vardır. Yalnız bir oda kurar ya da bir odaya katılırsanız çalışır. Daha önce çevrim içi oynamayı kabul
+  etmediyseniz oyun aynı bilgiyi orada da gösterir; "Oda Kur" ya da "Katıl" düğmesine basmak "Tamam" demekle aynıdır:
+  odadan çıkıp kendi seferinize dönünce 1. bölümdeki bilgiler de gider. "Koda Katıl" yalnız kod yazılan pencereyi açar,
+  hiçbir şey göndermez. Odadayken ne gönderildiği <a href="#ortak-deniz">1. bölümün sonundadır</a>.</li>
 </ul>
 <p>Hangisini kullandığınızı oyundan da anlayabilirsiniz: Seyir Defteri'nde "Kaptanlar" sayfası varsa sürümünüzde
 çevrim içi özellikler vardır.</p>
 
 <h2>1. Çevrim içi oynarken sunucuya giden ve orada tutulan veriler</h2>
-<p>Bu bölüm yalnız "Bu oyun çevrim içi" kutusunda "Tamam" diyenler içindir. Oyun açıkken ve internet varken şu
+<p>Bu bölüm yalnız çevrim içi oynamayı kabul edenler içindir ("Bu oyun çevrim içi" kutusunda "Tamam" ya da "Arkadaşla
+Oyna"da "Oda Kur" veya "Katıl" diyenler). Oyun açıkken ve internet varken şu
 bilgileri oyunun kendisi sunucuya gönderir ya da sunucu oluşturur. Tarayıcı sürümünde aşağıda "telefonunuz" denen yer,
 oyunu açtığınız tarayıcıdır.</p>
 <ul>
@@ -105,6 +113,22 @@ oyunu açtığınız tarayıcıdır.</p>
 </ul>
 <p>Oyunda yazı yazılan bir alan yoktur; sohbet, mesaj ya da fotoğraf paylaşma da yoktur. Sefer kaydınızın tamamı
 sunucuya gönderilmez, yalnız yukarıdaki özet gider.</p>
+<h3 id="ortak-deniz">Arkadaşınızla aynı denizde oynarken</h3>
+<p>"Arkadaşla Oyna"da bir oda kurar ya da bir odaya katılırsanız, odada kaldığınız sürece şunlar oda sunucusuna ve onun
+üzerinden odadaki öbür oyunculara anlık gider: geminizin oyun haritasındaki yeri (gerçek konumunuz değil), yönü, hızı ve
+canı; attığınız gülleler; altın sandığı aldığınız, çaldığınız ya da düşürdüğünüz ve battığınız anlar; kaptan adınızın
+listedeki sıra numarası; gemi sınıfınız, geliştirme seviyeleriniz ve geminizin görünüşü. Odaya oyuncu kimliğiniz, gizli anahtarınız, oyuncu numaranız, arkadaş
+kodunuz ve altınınız gönderilmez; yerlerine her oda için yeni üretilen rastgele bir sayı kullanılır.</p>
+<p>Geminizin yol boyunca geçtiği yerler ve atışlarınız hiçbir yere kaydedilmez. Sunucu, oda açık olduğu sürece yalnız
+odanın yürümesi için gerekenleri tutar: odanın kapanacağı zaman, süren ve son biten turun puanları, batma sayıları,
+sandığın yeri, hangi rastgele sayının hangi sırada oturduğu, o sıradan en son ne zaman ve kaç ileti geldiği. Oda,
+açıldıktan en geç 30 dakika sonra kapanır ve bunlar silinir. Ayrıca o gün kaç oda açıldığı ve açık odaların kodları
+tutulur, odayı kimin açtığı yazılmaz; süresi dolan kod, sonraki oda açılırken silinir. Günün bütün odaları tek yerden
+açılıp bitirilmesin diye internet adresinizden 0 ile 63 arasında küçük bir sayı türetilir ve o sayıdan o gün kaç oda
+açıldığı tutulur. Adresin kendisi yazılmaz, bu sayı sizi tanıtmaz; sayım, ertesi gün ilk oda açılırken sıfırlanır. Cloudflare, bir arızadan geri
+dönebilmek için bu kayıtların geçmişini en çok 30 gün tutabilir; oyun o geçmişi kullanmaz.</p>
+<p>Odada yazışma, ses ya da hazır mesaj yoktur. Oda kodunu ya da bağlantısını bilen herkes, yer varsa odaya girebilir;
+kime vereceğinize siz karar verirsiniz.</p>
 <p><strong>İstenmeyenler.</strong> Oyun adınızı, e-posta adresinizi, telefon numaranızı, konumunuzu, rehberinizi,
 fotoğraflarınızı, reklam kimliğinizi ve cihazınızın kimlik numaralarını istemez ve sunucuya göndermez. Bu, bütün
 sürümler için geçerlidir.</p>
@@ -117,16 +141,21 @@ sürümler için geçerlidir.</p>
   <li><strong>Arkadaşlarınız ayrıca:</strong> toplam ganimetinizi ve o an "Denizde" mi "Korumada" mı olduğunuzu görür.</li>
   <li><strong>Bastığınız kaptan:</strong> kendisini sizin bastığınızı ve kaybettiği altını öğrenir; baskının zamanı da
   onun telefonuna gider.</li>
-  <li><strong>Kimseye gösterilmeyenler:</strong> rastgele kimliğiniz ve gizli anahtarınız. Arkadaş kodunuzu oyunda
-  yalnız siz görürsünüz; kime vereceğinize siz karar verirsiniz.</li>
+  <li><strong>Arkadaş kodunuz ve davet bağlantınız:</strong> Oyun kodunuzu başka oyunculara göstermez; kime vereceğinize
+  siz karar verirsiniz. "Arkadaşını davet et" kodunuzu bir bağlantının içine yazar ve telefonunuzun paylaş penceresini
+  açar; kime gönderdiğinizi geliştirici bilmez. Bağlantıyı alan herkes kodunuzu görür ve sizi arkadaş ekleyebilir.
+  Kod, bağlantının # işaretinden sonraki bölümündedir; tarayıcılar o bölümü sayfayı sunan şirkete göndermez.</li>
+  <li><strong>Aynı odada oynadıklarınız:</strong> kaptan adınızı, geminizi ve o turdaki puanınızı görür.</li>
+  <li><strong>Kimseye gösterilmeyenler:</strong> rastgele kimliğiniz ve gizli anahtarınız.</li>
 </ul>
 
 <h2>3. Bu veriler ne için kullanılır?</h2>
 <p>Yalnız çevrim içi oyunu çalıştırmak için: başka kaptanların gemilerini denizinizde göstermek, baskınları ve
-ganimeti hesaplamak, arkadaş listesini ve sıralamayı tutmak, günlük baskın sınırı gibi kurallarla kötüye kullanımı
-önlemek. Geliştirici bu kayıtlara bir arızayı gidermek ya da bir isteğinizi yerine getirmek için de bakabilir. Veriler
+ganimeti hesaplamak, arkadaş listesini ve sıralamayı tutmak, arkadaşınızla aynı denizde oynamanızı sağlamak, günlük
+baskın sınırı gibi kurallarla kötüye kullanımı önlemek. Geliştirici bu kayıtlara bir arızayı gidermek ya da bir isteğinizi yerine getirmek için de bakabilir. Veriler
 reklam ya da pazarlama için kullanılmaz, sizi başka uygulamalarda ya da sitelerde izlemek için kullanılmaz, satılmaz.</p>
-<p>Bu veriler, kutuda "Tamam" diyerek çevrim içi oynamayı kabul ettiğiniz için işlenir. Verinizi silerek bundan
+<p>Bu veriler, çevrim içi oynamayı kabul ettiğiniz için işlenir ("Bu oyun çevrim içi" kutusunda "Tamam" ya da "Arkadaşla
+Oyna"da "Oda Kur" veya "Katıl" diyerek). Verinizi silerek bundan
 istediğiniz an vazgeçebilirsiniz (<a href="#veri-silme">9. bölüm</a>).</p>
 
 <h2>4. Veriler nerede tutulur, kimle paylaşılır?</h2>
@@ -138,7 +167,8 @@ işler.</p>
 <p>Öbür oyuncuların gördükleri (2. bölüm) ve yasal bir zorunluluk dışında veriler başka kimseyle paylaşılmaz.
 Geliştirici, oyuncu verisini bu sayfada anlatılanla aynı ya da denk koruma sağlamayan bir hizmete vermez.</p>
 <p><strong>IP adresi.</strong> İnternette her bağlantıda olduğu gibi, oyun sunucuya bağlanırken IP adresiniz
-Cloudflare'e ulaşır. Oyun IP adresinizi veritabanına yazmaz ve konumunuzu bulmak için kullanmaz. Sunucu, gelen
+Cloudflare'e ulaşır. Oyun IP adresinizi veritabanına yazmaz ve konumunuzu bulmak için kullanmaz; yalnız siz oda
+kurarken, <a href="#ortak-deniz">1. bölümün sonunda</a> anlatılan günlük sınır için bir an bakar. Sunucu, gelen
 isteklerin kaydını tutmayacak biçimde ayarlanmıştır. Geliştirici bir arızayı giderirken istekleri o an canlı
 izleyebilir; bu sırada IP adresi, internet sağlayıcısının adı ve yaklaşık yer (ülke, şehir) görünebilir, ama
 kaydedilmez. Cloudflare'in kendi ağını işletirken ve korurken işlediği veriler için
@@ -163,6 +193,8 @@ saklar:</p>
   görevlerinden kalan yadigârlar, toplanan mühür sayısı ve kazanılan san, batırılan korsan sayısı gibi oyun içi sayaçlar, kazanılan rütbe, defterden seçilen hedef, Boyahane'de seçilen ve açılan boyalar ile bayrak
   ve bir kez gösterilen defter duyurularının işaretleri vardır.</li>
   <li><strong>Küçük ayarlar:</strong> ses ayarı ve bazı ipuçlarının gösterildiğine dair işaretler.</li>
+  <li><strong>Davet ve oda notu (1.3'ten itibaren):</strong> dokunduğunuz davet bağlantısındaki kod, siz cevap verene ya
+  da arkadaş eklenene kadar; içinde olduğunuz odanın kodu ve rastgele sayısı, odadan ayrılana ya da oda kapanana kadar.</li>
   <li><strong>Tam Oyun durumu (yalnız iPhone):</strong> Tam Oyun'a sahip olup olmadığınız, satın alma ekranının bir
   kez gösterildiğine dair işaret ve Tam Oyun alınınca verilecek, bekletilen inciler.</li>
   <li><strong>Çevrim içi kimlik (yalnız çevrim içi özellikleri olan sürümde):</strong> rastgele oyuncu kimliğiniz ve
@@ -206,7 +238,7 @@ erişimi gibi hiçbir izin istemez.</p>
   ya da bilgisayarınıza yedeklenebilir ve yeni bir cihaza geri yüklenebilir. Çevrim içi kimliğiniz de bu yedeğe
   girebilir; böylece yeni telefonda aynı kaptan olarak sürdürebilirsiniz.</li>
 </ul>
-<p>Yedekle birlikte ilk açılış kutusuna verdiğiniz cevap da geri gelir. Cevabınız "Tamam" idiyse kutu yeniden çıkmaz ve
+<p>Yedekle birlikte çevrim içi oyun için verdiğiniz cevap da geri gelir. Kabul ettiyseniz kutu yeniden çıkmaz ve
 oyun sunucuya aynı kimlikle bağlanır. Kaydınızı yedek alındıktan sonra silmiş olsanız da böyledir; o zaman bu kimlikle
 yeni bir kayıt açılır. Bunu istemezseniz oyunun içinden verinizi yeniden silin.</p>
 <p>Bu yedekleri telefonunuzun işletim sistemi yönetir; geliştiriciye ulaşmaz. Yedeklemeyi telefonunuzun Ayarlar
@@ -242,7 +274,7 @@ değildir.</p>
   <li>Verinizi e-postayla sildirdiyseniz ve oyun telefonunuzda çevrim içi kuruluysa, oyun bir sonraki bağlantıda yeniden
   kaydolur. Bunu istemiyorsanız oyunun içindeki düğmeyi kullanın. On iki ay sonra silinen kayıtta da böyledir:
   oyunu yeniden açarsanız yeni bir kayıt oluşur.</li>
-  <li>Sildikten sonra yeniden "Tamam" derseniz yeni bir kaptan olarak baştan kaydolursunuz; eski kayıt geri gelmez.
+  <li>Sildikten sonra çevrim içi oynamayı yeniden kabul ederseniz yeni bir kaptan olarak baştan kaydolursunuz; eski kayıt geri gelmez.
   Telefon yedeğinden geri gelen eski kimlik için <a href="#yedek">8. bölüme</a> bakın.</li>
   <li>Kaydınız silinince sizin yaptığınız ve yediğiniz baskınların kayıtları da silinir. O baskınlarda başka
   oyuncuların kazandığı ya da kaybettiği altın değişmez.</li>
@@ -286,6 +318,8 @@ içi oynamak için Tam Oyun gerekmez. Android uygulamasında ve tarayıcı sür�
 Oyun'un fiyatını ve "bu Apple hesabı Tam Oyun'a sahip mi" bilgisini alır ve bunu telefonunuzda saklar; oyunun
 sunucusuna göndermez. Apple geliştiriciye satışların toplu dökümünü verir; bu dökümde adınız ya da iletişim bilginiz
 yoktur. Satın alma, iade ve Apple hesabınızla ilgili veriler için Apple'ın gizlilik politikası geçerlidir.</p>
+<p>iPhone sürümü bazen Apple'ın App Store puan penceresinin açılmasını ister. Pencereyi Apple gösterir; puan verip
+vermediğinizi oyun öğrenmez.</p>
 
 <h2 id="tarayici">13. Tarayıcı sürümü</h2>
 <p>Oyun, Android telefonda ve bilgisayarda
@@ -294,8 +328,8 @@ indirmeden oynanabilir. iPhone ve iPad'de bu adres oyunu başlatmaz, App Store'a
 sunucusuna bağlanmaz. 5, 6, 7 ve 8. bölümlerde uygulama ve telefon için yazılanların yerine tarayıcı sürümünde
 şunlar geçerlidir:</p>
 <ul>
-  <li><strong>Çevrim içi oyun.</strong> iPhone'daki çevrim içi sürümle aynıdır: siz "Tamam" demeden oyunun sunucusuna
-  hiçbir şey gönderilmez, "Tamam" derseniz 1. bölümdeki bilgiler gider. 2, 3, 4 ve 9. bölümler burada da geçerlidir;
+  <li><strong>Çevrim içi oyun.</strong> iPhone'daki çevrim içi sürümle aynıdır: siz kabul etmeden oyunun sunucularına
+  hiçbir şey gönderilmez, kabul ederseniz 1. bölümdeki bilgiler gider. 2, 3, 4 ve 9. bölümler burada da geçerlidir;
   sunucuyla bağlantı şifrelidir (HTTPS).</li>
   <li><strong>Kaydın yeri.</strong> 6. bölümde sayılan kayıtlar (Tam Oyun durumu dışında) bu cihazda, oyunu açtığınız
   tarayıcının bu siteye ayırdığı alanda durur. Oyun ayrıca internetsiz açılabilmek için kendi dosyalarının bir kopyasını,
@@ -347,7 +381,7 @@ Store'da hesap sahibinin adı yazar. Gizlilikle ilgili sorularınız ve istekler
 
 <section lang="en" id="english">
 <h2>Privacy Policy - English summary</h2>
-<p class="alt">Effective date: 31 December 2026</p>
+<p class="alt">Effective date: 2 January 2027</p>
 <p>This is the privacy policy of <strong>Mercan Rotası</strong> for Android and iPhone and of its browser version.</p>
 <ul>
   <li><strong>In short.</strong> There are no accounts and no sign-in. The game never asks for your name, email address,
@@ -357,13 +391,15 @@ Store'da hesap sahibinin adı yazar. Gizlilikle ilgili sorularınız ve istekler
   nothing to the developer or to a game server. Version 1.1 and later on iPhone offer <em>optional</em> online
   features. On first launch a notice ("Bu oyun çevrim içi") asks you: "Tamam" (OK) connects the game to its server;
   "Çevrim içi olmadan oyna" (play without going online) means nothing is sent. Nothing is sent before you choose.
+  From version 1.3, tapping "Oda Kur" (create a room) or "Katıl" (join) under "Arkadaşla Oyna" (play with a friend) is the
+  same consent as "Tamam".
   On Android, version 1.2.1 and earlier have no online features and send nothing to a game server; version 1.2.2 and
   later have the same optional online features as version 1.1 on iPhone and ask in the same way. The browser version (Android phones and computers) has the same optional
   online features as version 1.1 on iPhone and asks in the same way.</li>
   <li><strong>Browser version.</strong> The game can be played without installing at
   <a href="https://sipahi-apps.github.io/mercan-rotasi/oyna/">sipahi-apps.github.io/mercan-rotasi/oyna</a>. On iPhone and
   iPad that address does not start the game or contact the game server; it shows a link to the App Store. Online play
-  sends the same data as on iPhone, and only after you choose "Tamam". What is said below about the app and your phone's
+  sends the same data as on iPhone, and only after you agree in the same way. What is said below about the app and your phone's
   storage and backup is replaced by this: the saved game, the online player ID and a copy of the game's files for offline
   play are kept in the storage your browser gives this site on this device, together with a mark that the browser was
   asked once to keep the data, a random mark showing which tab saved the voyage last, and your full-screen choice and the
@@ -386,14 +422,32 @@ Store'da hesap sahibinin adı yazar. Gizlilikle ilgili sorularınız ve istekler
   (who raided whom, when, the gold taken and a random transaction number; your total loot, raid count and the end of
   your protection time); the number of the last raid applied on your phone (sent only to find new raids, not stored); friendships and when they were made; when you first registered and last connected. The game
   has no text fields, chat or photo sharing. The full saved game is not sent.</li>
+  <li><strong>Playing in the same sea with friends (version 1.3 and later, and the browser version).</strong> While you are
+  in a room you created or joined, your ship's position on the game map (not your real location), heading, speed and
+  health, the cannonballs you fire, the moments you take, steal or lose the golden chest or sink, your captain name's list
+  number and your ship's class, upgrade levels and look are relayed live to the other players in that room through the room server. Your player ID,
+  key, player number, friend code and gold are not sent there; a new random number is used for each room. The course
+  your ship sails and your shots are not stored. While the room is open the server keeps only what it needs to run it: when
+  the room closes, the scores of the current and the last finished round, how often ships sank, the chest's position, which
+  random number has which seat, and when the last message came from that seat and how many. The room closes at most 30
+  minutes after it opened and these are deleted. The number of rooms opened that day and the codes of open rooms are also
+  kept, not who opened them; an expired code is deleted when the next room is opened. So that one place cannot use up all
+  of the day's rooms, a small number from 0 to 63 is derived from your IP address when you create a room, and the rooms
+  created under that number that day are counted. The address itself is not stored and the number cannot identify you; the
+  counts are cleared when the first room of the next day is created. Cloudflare may keep the history of
+  these records for up to 30 days so that data can be restored after a fault; the game does not use that history. There is
+  no chat, voice or ready-made message. Anyone who has the room code or link can enter if there is a free seat.</li>
   <li><strong>What other players see.</strong> Anyone playing online may be shown your captain name and number, your
   progress summary (including gold), your ship's look and, if you are among the top captains, your loot. Your ship can
   appear in their sea while you are away. Friends also see your total loot and whether you can be raided. A captain you
-  raid learns that it was you, when, and how much gold was lost. Your random ID and key are shown to no one, and your
-  friend code is shown in the game only to you.</li>
+  raid learns that it was you, when, and how much gold was lost. Your random ID and key are shown to no one. The game does
+  not show your friend code to other players; if you use "Arkadaşını davet et" (invite your friend), the code is written
+  into a link you send yourself through your phone's share window. Everyone who gets the link sees the code and can add
+  you. The code is in the part of the link after the # sign, which browsers do not send to the company hosting the page.</li>
   <li><strong>Why.</strong> Only to run the online game (other captains' ships, raids, friends, ranking), to limit abuse,
   to fix faults and to answer your requests. Not for advertising or marketing. The data is processed because you agreed to
-  play online by tapping "Tamam"; you can withdraw at any time by deleting your data.</li>
+  play online (by tapping "Tamam", or "Oda Kur" or "Katıl" under "Arkadaşla Oyna"); you can withdraw at any time by
+  deleting your data.</li>
   <li><strong>Where, and who receives it.</strong> The game server runs on Cloudflare, Inc., which processes the data on
   the developer's behalf under its
   <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">data processing addendum</a>. The database is outside
@@ -402,7 +456,8 @@ Store'da hesap sahibinin adı yazar. Gizlilikle ilgili sorularınız ve istekler
   else. The developer does not give player data to any service that does not provide the same or equal protection as
   described here.</li>
   <li><strong>IP address.</strong> When the game connects, your IP address necessarily reaches Cloudflare. The game does
-  not write it to its database or use it to find your location, and the server is set not to keep request logs. While
+  not write it to its database or use it to find your location; it only looks at it for a moment when you create a room,
+  for the daily limit described above. The server is set not to keep request logs. While
   fixing a fault the developer may watch requests live; IP address, network provider and approximate location may be
   visible then, but are not recorded.</li>
   <li><strong>Security.</strong> The connection between the game and the server is encrypted (HTTPS). Data on your phone
@@ -453,7 +508,8 @@ Store'da hesap sahibinin adı yazar. Gizlilikle ilgili sorularınız ve istekler
   on your phone and does not send it to the game server. The phone contacts Apple's store when the game opens and when
   you buy or restore; this does not depend on your online choice. Apple gives the developer sales totals without your
   name or contact details. Deleting the app does not remove the purchase; use "Satın Alımı Geri Yükle" (Restore
-  Purchase). The Android app and the browser version have no purchases.</li>
+  Purchase). The Android app and the browser version have no purchases. The iPhone version sometimes asks Apple to show
+  its App Store rating window; the game does not learn whether you gave a rating.</li>
   <li><strong>Support emails.</strong> If you write to us, your email address and message are used only to answer you and
   handle your request, and are not shared. You can ask for the correspondence to be deleted. Gmail carries and stores
   the email, under Google's privacy policy.</li>

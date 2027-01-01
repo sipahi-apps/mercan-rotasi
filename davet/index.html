@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b3a5c">
+<meta name="robots" content="noindex">
+<title>Mercan Rotası: denizde seni bekliyorum</title>
+<meta name="description" content="Bağlantıya dokun, gemilerimiz aynı denizde buluşsun. iPhone’da, Android’de ve bilgisayarda oynanır.">
+<link rel="icon" type="image/png" sizes="192x192" href="../oyna/simge-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sipahi Apps">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Mercan Rotası: denizde seni bekliyorum">
+<meta property="og:description" content="Bağlantıya dokun, gemilerimiz aynı denizde buluşsun. iPhone’da, Android’de ve bilgisayarda oynanır.">
+<meta property="og:image" content="https://sipahi-apps.github.io/mercan-rotasi/oyna/paylas.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mercan Rotası: denizde yelkenli bir gemi">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+// davet bağlantısı: …/davet/#arkadas=<altı rakam> arkadaş olmak için, …/davet/#oda=<altı ila sekiz rakam> ortak denizdeki oda için.
+// Kod "#" bölümündedir, siteye gönderilmez; oyunun sayfasına aynen geçer.
+// Ayrı sayfa olmasının nedeni: telefonda kurulu oyun yalnız bu yolu açar, tarayıcıda oynanan …/oyna/ adresine karışmaz.
+// Cihazda oyunun eski bir sürümü saklıysa yavaş internette o açılırdı ve daveti tanımazdı: eski kopya önce burada silinir
+(async () => {
+  const sil = (async () => {
+    for (const k of await caches.keys()) if (k.startsWith('mercan-oyna-') && k !== 'mercan-oyna-6fd06beb2b45') await caches.delete(k);
+  })().catch(() => { /* saklama alanı yok ya da kapalı */ });
+  await Promise.race([sil, new Promise((r) => setTimeout(r, 600))]);
+  location.replace('../oyna/' + location.hash);
+})();
+</script>
+<style>
+  html,body{margin:0;height:100%;background:#0b3a5c;color:#f4ead6;font:400 17px/1.45 system-ui,sans-serif}
+  body{display:flex;align-items:center;justify-content:center;text-align:center}
+  a{color:#ffd75e;font-weight:700}
+</style>
+</head>
+<body>
+<p><a href="../oyna/">Mercan Rotası’nı aç</a></p>
+</body>
+</html>
