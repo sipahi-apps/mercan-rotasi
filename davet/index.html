@@ -26,7 +26,7 @@
 // Cihazda oyunun eski bir sürümü saklıysa yavaş internette o açılırdı ve daveti tanımazdı: eski kopya önce burada silinir
 (async () => {
   const sil = (async () => {
-    for (const k of await caches.keys()) if (k.startsWith('mercan-oyna-') && k !== 'mercan-oyna-7f64eceaf868') await caches.delete(k);
+    for (const k of await caches.keys()) if (k.startsWith('mercan-oyna-') && k !== 'mercan-oyna-5c4ba816083d') await caches.delete(k);
   })().catch(() => { /* saklama alanı yok ya da kapalı */ });
   await Promise.race([sil, new Promise((r) => setTimeout(r, 600))]);
   location.replace('../oyna/' + location.hash);
