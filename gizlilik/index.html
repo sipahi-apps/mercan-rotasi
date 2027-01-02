@@ -50,8 +50,9 @@ Oyunun hangi veriyi nereye gönderdiğini, neyi sakladığını ve verinizi nas�
     <li>Hesap açılmaz. Oyun adınızı, e-posta adresinizi, telefon numaranızı ve konumunuzu istemez. Google Play denemesine
     kendiniz katılırsanız Gmail adresinizi geliştirici görür (<a href="#tarayici">13. bölüm</a>).</li>
     <li>Reklam, kullanım ölçümü, hata raporu gönderimi ve üçüncü taraf izleyici yoktur. Verileriniz satılmaz.</li>
-    <li>Çevrim içi oynamak isteğe bağlıdır. Siz onaylamadan oyunun sunucularına hiçbir şey gönderilmez. Onay, "Bu oyun
-    çevrim içi" kutusunda "Tamam" demek ya da "Arkadaşla Oyna"da "Oda Kur" veya "Katıl" düğmesine basmaktır.</li>
+    <li>Çevrim içi oynamak isteğe bağlıdır. Siz onaylamadan oyunun sunucularına hiçbir şey gönderilmez. Onay, oyunun
+    sorduğu kutuda "Evet, çevrim içi oyna" (eski sürümlerde "Tamam") demek ya da "Arkadaşla Oyna"da "Oda Kur" veya
+    "Katıl" düğmesine basmaktır.</li>
     <li>Çevrim içi oynarsanız sunucuya rastgele bir oyuncu kimliği ve oyun içi bilgileriniz gider. Bunları oyunun
     içinden istediğiniz an silebilirsiniz (<a href="#veri-silme">9. bölüm</a>).</li>
     <li>Sefer kaydınız ve Kaptanın Defteri telefonunuzda saklanır; tarayıcıda oynuyorsanız o cihazdaki o tarayıcıda.</li>
@@ -67,18 +68,21 @@ Oyunun hangi veriyi nereye gönderdiğini, neyi sakladığını ve verinizi nas�
   <li><strong>1.0 (iPhone ve Android):</strong> Çevrim içi özellik yoktur. Oyun kişisel veri toplamaz;
   geliştiriciye ya da bir oyun sunucusuna hiçbir veri göndermez. Bu yüzden veri onayı da istemez. Aşağıdaki 1-4.
   bölümler bu sürümü ilgilendirmez.</li>
-  <li><strong>iPhone'da 1.1 ve sonrası:</strong> Çevrim içi özellikler vardır ve isteğe bağlıdır. Oyun ilk açılışta
-  "Bu oyun çevrim içi" başlıklı bir kutuyla sorar. "Tamam" derseniz oyun sunucuya bağlanır. "Çevrim içi olmadan oyna"
-  derseniz sunucuya hiçbir şey gönderilmez.</li>
+  <li><strong>iPhone'da 1.1 ve sonrası:</strong> Çevrim içi özellikler vardır ve isteğe bağlıdır. Oyun bunu bir
+  kutuyla sorar: yeni sürümlerde ilk incinizi bulduktan sonra (Kaptanlar sayfasını açarsanız ya da bir davet
+  bağlantısına dokunursanız daha önce) "Çevrim içi oynamak ister misin?" başlığıyla, eski sürümlerde ilk açılışta "Bu oyun çevrim içi" başlığıyla. "Evet, çevrim içi oyna" (eski sürümlerde "Tamam") derseniz
+  oyun sunucuya bağlanır. "Hayır, çevrim içi olmadan" (eski sürümlerde "Çevrim içi olmadan oyna") derseniz sunucuya
+  hiçbir şey gönderilmez. Siz seçene kadar da hiçbir şey gönderilmez. Bu sayfada "Evet" ve "Hayır" diye anılan
+  cevaplar, eski sürümlerdeki bu iki düğme için de geçerlidir.</li>
   <li><strong>Android uygulaması:</strong> 1.2.1 ve önceki sürümlerde çevrim içi özellik yoktur; sunucuya hiçbir veri
-  gönderilmez. 1.2.2'den itibaren iPhone'daki 1.1 gibi isteğe bağlı çevrim içi özellikler vardır ve aynı kutuyla sorar;
-  "Tamam" derseniz sunucuya aynı bilgiler gider.</li>
+  gönderilmez. 1.2.2'den itibaren iPhone'daki 1.1 gibi isteğe bağlı çevrim içi özellikler vardır ve aynı şekilde sorar;
+  "Evet" derseniz sunucuya aynı bilgiler gider.</li>
   <li><strong>Tarayıcı sürümü (Android telefonda ve bilgisayarda):</strong> iPhone'daki 1.1 gibi isteğe bağlı çevrim içi
-  özellikleri vardır ve aynı kutuyla sorar; "Tamam" derseniz sunucuya aynı bilgiler gider. Kaydın yeri ve sayfayı sunan
+  özellikleri vardır ve aynı şekilde sorar; "Evet" derseniz sunucuya aynı bilgiler gider. Kaydın yeri ve sayfayı sunan
   GitHub için <a href="#tarayici">13. bölüme</a> bakın.</li>
   <li><strong>Arkadaşınızla aynı denizde oynama:</strong> iPhone'da ve Android'de 1.3'ten itibaren, tarayıcı sürümünde
   ise şimdiden vardır. Yalnız bir oda kurar ya da bir odaya katılırsanız çalışır. Daha önce çevrim içi oynamayı kabul
-  etmediyseniz oyun aynı bilgiyi orada da gösterir; "Oda Kur" ya da "Katıl" düğmesine basmak "Tamam" demekle aynıdır:
+  etmediyseniz oyun aynı bilgiyi orada da gösterir; "Oda Kur" ya da "Katıl" düğmesine basmak "Evet" demekle aynıdır:
   odadan çıkıp kendi seferinize dönünce 1. bölümdeki bilgiler de gider. "Koda Katıl" yalnız kod yazılan pencereyi açar,
   hiçbir şey göndermez. Odadayken ne gönderildiği <a href="#ortak-deniz">1. bölümün sonundadır</a>.</li>
 </ul>
@@ -86,7 +90,7 @@ Oyunun hangi veriyi nereye gönderdiğini, neyi sakladığını ve verinizi nas�
 çevrim içi özellikler vardır.</p>
 
 <h2>1. Çevrim içi oynarken sunucuya giden ve orada tutulan veriler</h2>
-<p>Bu bölüm yalnız çevrim içi oynamayı kabul edenler içindir ("Bu oyun çevrim içi" kutusunda "Tamam" ya da "Arkadaşla
+<p>Bu bölüm yalnız çevrim içi oynamayı kabul edenler içindir (oyunun sorusuna "Evet" ya da "Arkadaşla
 Oyna"da "Oda Kur" veya "Katıl" diyenler). Oyun açıkken ve internet varken şu
 bilgileri oyunun kendisi sunucuya gönderir ya da sunucu oluşturur. Tarayıcı sürümünde aşağıda "telefonunuz" denen yer,
 oyunu açtığınız tarayıcıdır.</p>
@@ -154,7 +158,7 @@ sürümler için geçerlidir.</p>
 ganimeti hesaplamak, arkadaş listesini ve sıralamayı tutmak, arkadaşınızla aynı denizde oynamanızı sağlamak, günlük
 baskın sınırı gibi kurallarla kötüye kullanımı önlemek. Geliştirici bu kayıtlara bir arızayı gidermek ya da bir isteğinizi yerine getirmek için de bakabilir. Veriler
 reklam ya da pazarlama için kullanılmaz, sizi başka uygulamalarda ya da sitelerde izlemek için kullanılmaz, satılmaz.</p>
-<p>Bu veriler, çevrim içi oynamayı kabul ettiğiniz için işlenir ("Bu oyun çevrim içi" kutusunda "Tamam" ya da "Arkadaşla
+<p>Bu veriler, çevrim içi oynamayı kabul ettiğiniz için işlenir (oyunun sorusuna "Evet" ya da "Arkadaşla
 Oyna"da "Oda Kur" veya "Katıl" diyerek). Verinizi silerek bundan
 istediğiniz an vazgeçebilirsiniz (<a href="#veri-silme">9. bölüm</a>).</p>
 
@@ -199,7 +203,7 @@ saklar:</p>
   kez gösterildiğine dair işaret ve Tam Oyun alınınca verilecek, bekletilen inciler.</li>
   <li><strong>Çevrim içi kimlik (yalnız çevrim içi özellikleri olan sürümde):</strong> rastgele oyuncu kimliğiniz ve
   gizli anahtarınız, kaptan adınızın listedeki sırası, oyuncu numaranız, telefonunuza işlenen son baskının numarası,
-  gönderilmeyi bekleyen baskınlar ve ilk açılıştaki kutuda yaptığınız seçim. "Çevrim içi olmadan oyna" derseniz oyun bu
+  gönderilmeyi bekleyen baskınlar ve çevrim içi oynama sorusuna verdiğiniz cevap. "Hayır" derseniz oyun bu
   kimliği hiçbir yere göndermez.</li>
 </ul>
 <p>Bu kayıtlarda adınız ya da iletişim bilginiz yoktur. Oyun, 1. bölümde sayılanlar dışında bunları hiçbir yere
@@ -210,13 +214,13 @@ o da silinir.</p>
 
 <h2>7. İnternet ve izinler</h2>
 <p>Oyunun bütün içeriği uygulamanın içindedir ve oyun internet olmadan da oynanır. Çevrim içi özelliği olmayan
-sürümlerde ve "Çevrim içi olmadan oyna" dediğinizde oyunun kendisi ağ isteği yapmaz. Uygulama sizden konum, kamera, mikrofon, rehber ya da dosya
+sürümlerde ve çevrim içi oynamayı seçmediğinizde oyunun kendisi ağ isteği yapmaz. Uygulama sizden konum, kamera, mikrofon, rehber ya da dosya
 erişimi gibi hiçbir izin istemez.</p>
 <ul>
   <li>Çevrim içi oynarken oyun yalnız kendi sunucusuna bağlanır. Bağlantı yoksa hiçbir şey gönderilmez; bekleyen
   baskınlar bağlantı gelince gider.</li>
   <li>Android sürümü <code>INTERNET</code> iznini bildirir. Oyun bu izni yalnız çevrim içi oynarken kendi
-  sunucusuna bağlanmak için kullanır; çevrim içi özelliği olmayan sürümlerde ve "Çevrim içi olmadan oyna" dediğinizde bu
+  sunucusuna bağlanmak için kullanır; çevrim içi özelliği olmayan sürümlerde ve çevrim içi oynamayı seçmediğinizde bu
   izinle veri göndermez.</li>
   <li>Açılış ekranındaki Gizlilik penceresinde bu sayfaya giden "Tam Metin" düğmesi vardır. Sayfayı telefonunuzun
   tarayıcısı açar. Sayfa GitHub Pages üzerinde durur; ziyaretinizde GitHub'ın işlediği veriler için GitHub'ın gizlilik
@@ -262,7 +266,7 @@ kaydınız kendiliğinden silinir. On iki aydan eski baskın kayıtları da sili
 <p>Cloudflare, arızaya karşı veritabanının geçmişini 7 gün boyunca geri dönülebilir biçimde tutar. Silinen kaydınız bu
 geçmişte en çok 7 gün daha kalabilir; oyunda kullanılmaz.</p>
 <p><strong>Çevrim içi oynamaktan vazgeçmek.</strong> Önce verinizi oyunun içinden silin. Sonra oyunu kapatıp yeniden
-açın; kutu yeniden çıkınca "Çevrim içi olmadan oyna" deyin. Bundan sonra sunucuya hiçbir şey gönderilmez. Fikriniz
+açın; oyun yeniden sorunca "Hayır" deyin. Soru gelene kadar da, "Hayır" dedikten sonra da sunucuya hiçbir şey gönderilmez. Fikriniz
 değişirse "Kaptanlar" sayfasındaki "Çevrim içi oyna" düğmesini kullanabilirsiniz. Oyunun geri kalanı bu seçime bağlı
 değildir.</p>
 <p>Bilmeniz gerekenler:</p>
@@ -307,7 +311,7 @@ yasalarınız benzer haklar tanıyorsa aynı adrese yazabilirsiniz.</p>
 <h2>11. Çocuklar</h2>
 <p>Mercan Rotası çocuklara özel olarak hazırlanmış bir uygulama değildir; 13 yaş ve üzeri oyuncular düşünülerek
 hazırlanmıştır. Oyun yaşınızı sormaz ve hangi yaşta olursa olsun hiçbir oyuncudan ad, e-posta, telefon numarası ya da
-konum istemez. 13 yaşından küçükler çevrim içi oynamamalı, ilk açılışta "Çevrim içi olmadan oyna" seçilmelidir.
+konum istemez. 13 yaşından küçükler çevrim içi oynamamalı, oyun sorunca "Hayır" seçilmelidir.
 Çocuğunuzun çevrim içi oynadığını ve verisinin silinmesini istediğinizi bize yazarsanız kaydı sileriz (9. bölüm).</p>
 
 <h2 id="tam-oyun">12. iPhone sürümü: Tam Oyun satın alması</h2>
@@ -344,7 +348,7 @@ sunucusuna bağlanmaz. 5, 6, 7 ve 8. bölümlerde uygulama ve telefon için yaz�
   cihazda aynı tarayıcıyı kullanan başka biri oyunu açarsa sizin seferinizi görür.</li>
   <li><strong>GitHub.</strong> Oyunun sayfasını GitHub, Inc. sunar (GitHub Pages). Sayfa açılırken IP adresiniz GitHub'a
   ulaşır; GitHub, ziyaretçilerin IP adresini güvenlik için kaydedip sakladığını açıklıyor. GitHub ABD'de kurulu bir
-  şirkettir; verileri ABD dahil başka ülkelerde de saklayıp işlediğini belirtiyor. Bu kayıtları geliştirici görmez. Bu, "Çevrim içi olmadan oyna" deseniz de böyledir, çünkü sayfanın kendisi oradan gelir. Gizlilik, destek ve
+  şirkettir; verileri ABD dahil başka ülkelerde de saklayıp işlediğini belirtiyor. Bu kayıtları geliştirici görmez. Bu, çevrim içi oynamasanız da böyledir, çünkü sayfanın kendisi oradan gelir. Gizlilik, destek ve
   Google Play denemesi sayfaları da aynı yerdedir.
   <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub'ın gizlilik
   açıklaması</a> geçerlidir.</li>
@@ -389,10 +393,13 @@ Store'da hesap sahibinin adı yazar. Gizlilikle ilgili sorularınız ve istekler
   advertising ID is not used. Your data is not sold and is not used to track you.</li>
   <li><strong>Which version does what.</strong> Version 1.0 (iPhone and Android) has no online features, collects no personal data and sends
   nothing to the developer or to a game server. Version 1.1 and later on iPhone offer <em>optional</em> online
-  features. On first launch a notice ("Bu oyun çevrim içi") asks you: "Tamam" (OK) connects the game to its server;
-  "Çevrim içi olmadan oyna" (play without going online) means nothing is sent. Nothing is sent before you choose.
+  features. The game asks you in a box: newer versions ask after you find the first pearl, or sooner if you open the
+  "Kaptanlar" (captains) page or tap an invitation link ("Çevrim içi oynamak ister misin?", would you like to play
+  online?), earlier versions ask on first launch ("Bu oyun çevrim içi", this game is
+  online). "Evet, çevrim içi oyna" (yes; "Tamam" in earlier versions) connects the game to its server; "Hayır, çevrim içi
+  olmadan" (no; "Çevrim içi olmadan oyna" in earlier versions) means nothing is sent. Nothing is sent before you choose.
   From version 1.3, tapping "Oda Kur" (create a room) or "Katıl" (join) under "Arkadaşla Oyna" (play with a friend) is the
-  same consent as "Tamam".
+  same consent as "Evet".
   On Android, version 1.2.1 and earlier have no online features and send nothing to a game server; version 1.2.2 and
   later have the same optional online features as version 1.1 on iPhone and ask in the same way. The browser version (Android phones and computers) has the same optional
   online features as version 1.1 on iPhone and asks in the same way.</li>
@@ -446,7 +453,7 @@ Store'da hesap sahibinin adı yazar. Gizlilikle ilgili sorularınız ve istekler
   you. The code is in the part of the link after the # sign, which browsers do not send to the company hosting the page.</li>
   <li><strong>Why.</strong> Only to run the online game (other captains' ships, raids, friends, ranking), to limit abuse,
   to fix faults and to answer your requests. Not for advertising or marketing. The data is processed because you agreed to
-  play online (by tapping "Tamam", or "Oda Kur" or "Katıl" under "Arkadaşla Oyna"); you can withdraw at any time by
+  play online (by tapping "Evet" or "Tamam" in the box, or "Oda Kur" or "Katıl" under "Arkadaşla Oyna"); you can withdraw at any time by
   deleting your data.</li>
   <li><strong>Where, and who receives it.</strong> The game server runs on Cloudflare, Inc., which processes the data on
   the developer's behalf under its
@@ -469,8 +476,8 @@ Store'da hesap sahibinin adı yazar. Gizlilikle ilgili sorularınız ve istekler
   and title from the Istanbul missions from version 1.2, in-game counters, rank,
   the target selected in the log, paints and flag chosen and unlocked in Boyahane, notices shown once); the sound setting
   and hint marks; on iPhone the Full Game status; and, in versions with online features, your random player ID and key,
-  captain name number, player number, the number of the last raid applied, raids waiting to be sent and the choice you
-  made on first launch. If you play without going online, the game sends this ID nowhere. On iPhone a copy of the same
+  captain name number, player number, the number of the last raid applied, raids waiting to be sent and your answer
+  to the online play question. If you play without going online, the game sends this ID nowhere. On iPhone a copy of the same
   data is kept in the app's own folder in case iOS clears the app's web storage; it is deleted with the app.</li>
   <li><strong>Internet and permissions.</strong> The game also works offline. Versions without online features, and later
   versions when you choose not to go online, make no network requests of their own. The app asks for no permissions such as location,
@@ -479,8 +486,8 @@ Store'da hesap sahibinin adı yazar. Gizlilikle ilgili sorularınız ve istekler
   hosted on GitHub Pages, under GitHub's privacy policy. The app contains open-source components, mainly Capacitor and
   three.js, that run inside the app; the game sends no data to their makers.</li>
   <li><strong>Device backup.</strong> Your phone's own backup (Google backup on Android; iCloud or computer backup on
-  iPhone) may include the data stored on your phone, including the online player ID and the choice you made on first
-  launch. If you had chosen to play online, a restored game connects again with the same ID without showing the box, even if
+  iPhone) may include the data stored on your phone, including the online player ID and your answer to the online
+  play question. If you had chosen to play online, a restored game connects again with the same ID without showing the box, even if
   you deleted your record after the backup was made; in that case delete it in the game again. The developer never receives
   these backups. You can turn backup off in your device settings.</li>
   <li><strong>Retention.</strong> Your record on the server is kept until you delete it. If you do not connect online for
@@ -492,8 +499,8 @@ Store'da hesap sahibinin adı yazar. Gizlilikle ilgili sorularınız ve istekler
   email <a href="mailto:sipahiapps@gmail.com">sipahiapps@gmail.com</a> with your captain name, its number and your
   friend code, all shown on the same page; requests are completed within 30 days. Cloudflare keeps a 7-day restorable
   history of the database, so a deleted record may remain there for up to 7 more days; the game does not use it.</li>
-  <li><strong>Withdrawing.</strong> Delete your online data in the game, close and reopen the game, and choose "Çevrim içi
-  olmadan oyna". You can go online again later on the "Kaptanlar" page. The rest of the game does not depend on this
+  <li><strong>Withdrawing.</strong> Delete your online data in the game, close and reopen the game, and choose "Hayır, çevrim
+  içi olmadan" ("Çevrim içi olmadan oyna" in earlier versions) when it asks again. You can go online again later on the "Kaptanlar" page. The rest of the game does not depend on this
   choice.</li>
   <li><strong>Please note.</strong> Deleting the app does not delete the record on the server right away; it stays until
   the twelve-month rule removes it, so please delete it in the game first. If it was deleted by email or by the
@@ -519,7 +526,7 @@ Store'da hesap sahibinin adı yazar. Gizlilikle ilgili sorularınız ve istekler
   Personal Data Protection Board. If the law where you live gives you similar rights, write to the same address.</li>
   <li><strong>Children.</strong> The game is not designed specifically for children; it is meant for players aged 13 and
   over. It does not ask your age and asks no one for a name, email address, phone number or location. Children under 13
-  should not play online: choose "Çevrim içi olmadan oyna". If you tell us that your child has played online and you want the
+  should not play online: choose "Hayır, çevrim içi olmadan" ("Çevrim içi olmadan oyna" in earlier versions). If you tell us that your child has played online and you want the
   data deleted, we will delete it.</li>
   <li><strong>Stores and changes.</strong> Data that Google or Apple process when you download, update or review the app is
   covered by their own policies. If the game's data practices change, this page is updated before that version is
